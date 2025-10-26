@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: wiremock-learning
+
+server:
+  port: 8082
+
+integration:
+  bank:
+    host: "https://6wzdv.wiremockapi.cloud/account"
+    url: "account"
+    timeout:
+      connectTimeout: 2000
+      readTimeout: 3000

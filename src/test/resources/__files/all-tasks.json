@@ -1,0 +1,16 @@
+[
+  {
+    "number": "LBC-123",
+    "title": "Покрыть тестами http клиенты",
+    "assignee": "Евгений Мамычкин",
+    "creationDate": "{{now}}",
+    "status": "WORKED"
+  },
+  {
+    "number": "LBC-321",
+    "title": "Напиши Hello world",
+    "assignee": "София Чеботарёва",
+    "creationDate": "{{now}}",
+    "status": "IN_REVIEW"
+  }
+]

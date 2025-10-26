@@ -1,0 +1,7 @@
+integration:
+  bank:
+    host: "http://localhost:${wiremock.server.port}/"
+    url: "tests"
+    timeout:
+      connectTimeout: 1000
+      readTimeout: 2000
