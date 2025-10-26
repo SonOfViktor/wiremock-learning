@@ -1,0 +1,16 @@
+[
+  {
+    "number": "LBC-567",
+    "title": "Покрыть тестами http клиенты",
+    "assignee": "{{request.query.name}}",
+    "creationDate": "2025-10-24",
+    "status": "{{request.query.status}}"
+  },
+  {
+    "number": "LBC-765",
+    "title": "Рефакторинг всех микросервисов",
+    "assignee": "{{request.query.name}}",
+    "creationDate": "2025-10-14",
+    "status": "{{request.query.status}}"
+  }
+]

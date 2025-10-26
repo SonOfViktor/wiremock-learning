@@ -1,0 +1,7 @@
+{
+  "number": "LBC-1000",
+  "title": "{{jsonPath request.body '$.title'}}",
+  "assignee": "{{jsonPath request.body '$.assignee'}}",
+  "creationDate": "2025-10-15",
+  "status": "BACKLOG"
+}
